@@ -1,0 +1,8 @@
+{
+  "name": "dating",
+  "description": "A global dating and social community app with real-time chat, video calls, location-based matching, live voice rooms, dating events, and strict anti-abuse moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

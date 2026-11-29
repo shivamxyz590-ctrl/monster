@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Kindred</string>
+    <string name="tagline_global_dating">Global Connections, Friendly Voices</string>
+    <string name="auth_phone_subtitle">Verify with your phone number and 6-digit OTP to join a safe, respectful global community.</string>
+    <string name="community_pledge">I pledge to treat every member with kindness. Abusive messages or harassment result in an immediate ID ban.</string>
+    <string name="error_invalid_phone">Please enter a valid phone number (at least 7 digits).</string>
+    <string name="error_invalid_otp">Invalid 6-digit OTP code. Please check and try again.</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_voice">Voice Rooms</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_profile">Safety &amp; Me</string>
+</resources>
